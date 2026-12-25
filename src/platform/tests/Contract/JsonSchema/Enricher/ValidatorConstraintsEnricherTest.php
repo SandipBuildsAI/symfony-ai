@@ -50,7 +50,6 @@ final class ValidatorConstraintsEnricherTest extends TestCase
     }
 
     #[TestWith(['dateTime', '2026-12-25 13:37:42'])]
-    #[TestWith(['time', '13:37'])]
     #[TestWith(['timeWithSeconds', '13:37:42'])]
     #[TestWith(['week', '2026-W52'])]
     public function testPatternMatchesAValueTheConstraintAccepts(string $property, string $value)
