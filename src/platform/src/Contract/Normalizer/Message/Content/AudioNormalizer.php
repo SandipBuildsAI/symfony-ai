@@ -47,7 +47,7 @@ final class AudioNormalizer implements NormalizerInterface
                 'data' => $data->asBase64(),
                 'format' => match ($data->getFormat()) {
                     'audio/mpeg' => 'mp3',
-                    'audio/wav' => 'wav',
+                    'audio/wav', 'audio/x-wav' => 'wav',
                     default => $data->getFormat(),
                 },
             ],

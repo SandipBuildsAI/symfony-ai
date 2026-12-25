@@ -72,5 +72,17 @@ final class AudioNormalizerTest extends TestCase
                 ],
             ],
         ];
+
+        yield 'wav data with the MIME type detected by PHP' => [
+            'UklGRiQAAABXQVZFZm10IBA=',
+            'audio/x-wav',
+            [
+                'type' => 'input_audio',
+                'input_audio' => [
+                    'data' => 'UklGRiQAAABXQVZFZm10IBA=',
+                    'format' => 'wav',
+                ],
+            ],
+        ];
     }
 }
