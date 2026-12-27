@@ -71,6 +71,15 @@ final class ValidatorConstraintsFixture
     #[Assert\DateTime]
     public string $dateTime;
 
+    #[Assert\DateTime(format: \DateTimeInterface::RFC3339)]
+    public string $dateTimeRfc3339;
+
+    #[Assert\DateTime(format: 'Y-m-d')]
+    public string $dateTimeWithoutTime;
+
+    #[Assert\DateTime(format: 'd/m/Y H:i')]
+    public string $dateTimeCustomFormat;
+
     #[Assert\Email]
     public string $email;
 
@@ -168,6 +177,9 @@ final class ValidatorConstraintsFixture
 
     #[Assert\Time(withSeconds: false)]
     public string $time;
+
+    #[Assert\Time]
+    public string $timeWithSeconds;
 
     #[Assert\Timezone]
     public string $timezone;
